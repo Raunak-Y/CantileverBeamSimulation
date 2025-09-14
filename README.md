@@ -72,16 +72,11 @@ error**, they are consistent with each other.
 
 ## Stress Distribution Visuals
 
--   ![Isometric View of von Mises Stress](path/to/isometric_stress.png)
-
--   ![Top View of von Mises Stress](path/to/top_view_stress.png)
-
--   ![Magnified View of Critical Stress
-    Element](path/to/magnified_stress.png)
-
--   ![Bending Stress Distribution](path/to/bending_stress.png)
-
--   ![Torsional Stress Distribution](path/to/torsional_stress.png)
+-   ![Isometric View of von Mises Stress]
+-   ![Top View of von Mises Stress]
+-   ![Magnified View of Critical Stress Element]
+-   ![Bending Stress Distribution]
+-   ![Torsional Stress Distribution]
 
 ## Conclusions
 
